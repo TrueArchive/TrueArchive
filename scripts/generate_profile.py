@@ -1,4 +1,4 @@
-import json, os, sys, urllib.request
+import base64, json, os, sys, urllib.request
 from datetime import date, timedelta
 from html import escape as e
 
@@ -10,7 +10,7 @@ def fetch():
     """Real data from GitHub GraphQL API (needs GH_TOKEN)."""
     token = os.environ["GH_TOKEN"]
     q = """query($login:String!){user(login:$login){
-      name createdAt followers{totalCount}
+    avatarUrl(size:160) createdAt followers{totalCount}
       repositories(ownerAffiliations:OWNER,privacy:PUBLIC,first:100){totalCount nodes{stargazerCount}}
       contributionsCollection{contributionCalendar{totalContributions
         weeks{contributionDays{contributionCount date}}}}}}"""
@@ -24,7 +24,8 @@ def fetch():
     weeks = [[d["contributionCount"] for d in w["contributionDays"]] for w in cal["weeks"]]
     days = [(d["date"], d["contributionCount"]) for w in cal["weeks"] for d in w["contributionDays"]]
     return {
-        "name": NAME_FALLBACK or u["name"] or LOGIN,
+        "name": NAME_FALLBACK or LOGIN,
+        "avatar": fetch_avatar(u["avatarUrl"]),
         "since": u["createdAt"][:4],
         "repos": u["repositories"]["totalCount"],
         "stars": sum(n["stargazerCount"] for n in u["repositories"]["nodes"]),
@@ -33,6 +34,19 @@ def fetch():
         "weekly": [sum(w) for w in weeks],
         "days": days,
     }
+
+
+def fetch_avatar(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "profile-svg"})
+        with urllib.request.urlopen(req, timeout=15) as response:
+            mime = response.headers.get_content_type()
+            if not mime.startswith("image/"):
+                return ""
+            encoded = base64.b64encode(response.read()).decode("ascii")
+        return f"data:{mime};base64,{encoded}"
+    except (OSError, ValueError):
+        return ""
 
 
 def streak(days):
@@ -49,7 +63,8 @@ def streak(days):
 
 
 if os.environ.get("MOCK"):
-    D = {"name": "[TU NOMBRE]", "since": "2026", "repos": 2, "stars": 0, "followers": 0, "total": 10,
+    D = {"name": NAME_FALLBACK or LOGIN, "avatar": fetch_avatar("https://github.com/TrueArchive.png?size=160"),
+         "since": "2026", "repos": 2, "stars": 0, "followers": 0, "total": 10,
          "weekly": [0] * 44 + [0, 1, 0, 2, 1, 3, 0, 3], "days": []}
 else:
     D = fetch()
@@ -101,9 +116,23 @@ def icon(name, x, y):
 # ---------- header ----------
 add_header_y = 40
 text(L, add_header_y, f"@{LOGIN} · on GitHub since {D['since']}", 12, MUTED)
-text(L, 90, D["name"], 32, TXT, "bold")
-text(L, 120, "Multiplatform Developer · SysAdmin · Cybersecurity Student", 14, "#c9d1d9")
-text(L, 144, "Building secure software, managing IT infrastructure, and hardening systems.", 12, MUTED)
+avatar_cx, avatar_cy = 94, 102
+add(f'<defs><clipPath id="avatar-clip"><circle cx="{avatar_cx}" cy="{avatar_cy}" r="36"/></clipPath></defs>')
+add(f'<path d="M72 58 H60 V67 M116 58 H128 V68 M52 94 H45 V108 H55 M133 109 H141 V95 H133" '
+    f'fill="none" stroke="{GREEN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+for node_x, node_y in ((60, 58), (128, 58), (45, 108), (141, 95)):
+    add(f'<circle cx="{node_x}" cy="{node_y}" r="3" fill="{BG}" stroke="{GREEN}" stroke-width="2"/>')
+add(f'<circle cx="{avatar_cx}" cy="{avatar_cy}" r="41" fill="{CARD}" stroke="{BORDER}" stroke-width="2"/>')
+if D["avatar"]:
+    add(f'<image href="{D["avatar"]}" x="58" y="66" width="72" height="72" '
+        f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)"/>')
+else:
+    add(f'<circle cx="{avatar_cx}" cy="{avatar_cy}" r="36" fill="{CARD}"/>')
+    text(avatar_cx, avatar_cy + 6, "TA", 20, GREEN, "bold", anchor="middle")
+add(f'<circle cx="{avatar_cx}" cy="{avatar_cy}" r="36" fill="none" stroke="{GREEN}" stroke-width="1.5"/>')
+text(162, 90, D["name"], 32, TXT, "bold")
+text(162, 120, "Multiplatform Developer · SysAdmin · Cybersecurity", 14, "#c9d1d9")
+text(162, 144, "Building secure software, managing IT infrastructure, and hardening systems.", 12, MUTED)
 
 # ---------- stats ----------
 sy = 172
@@ -123,20 +152,22 @@ add(f'<line x1="{L}" y1="{sy+92}" x2="{R}" y2="{sy+92}" stroke="#21262d"/>')
 # ---------- 01 selected work ----------
 y = section(sy + 140, "01", "Selected work") + 20
 cards = [
-    ("BrainRecord", ["Application for organizing knowledge,", "notes, and technical resources."],
-     "Java · SQL · Git"),
+    ("ScanReport", ["Escanea redes con Nmap y Nuclei;", "genera informes PDF explicados con IA."],
+     "Python · Nmap · Nuclei · Groq", "https://github.com/TrueArchive/ScanReport"),
     ("TrueArchive", ["Personal GitHub profile repository,", "technical portfolio, and documentation."],
-     "SVG · Markdown · GitHub Actions"),
+     "SVG · Markdown · GitHub Actions", "https://github.com/TrueArchive/TrueArchive"),
 ]
 cwid, gap, ch = 372, 16, 120
-for i, (t, d, s) in enumerate(cards):
+for i, (t, d, s, url) in enumerate(cards):
     x = L + i * (cwid + gap)
+    add(f'<a href="{e(url)}" target="_blank">')
     add(f'<rect x="{x+.5}" y="{y+.5}" width="{cwid-1}" height="{ch-1}" rx="8" fill="{CARD}" stroke="{BORDER}"/>')
     text(x + 20, y + 36, t, 16, TXT, "bold")
     text(x + cwid - 20, y + 36, "↗", 16, MUTED, anchor="end")
     text(x + 20, y + 62, d[0], 12, MUTED)
     text(x + 20, y + 80, d[1], 12, MUTED)
     text(x + 20, y + 104, s, 11, "#6e7681", mono=True)
+    add('</a>')
 y += ch
 
 # ---------- 02 technical expertise ----------
@@ -211,7 +242,7 @@ y = max(end_l, end_r)
 # ---------- 03 education ----------
 y = section(y + 56, "03", "Education") + 8
 edu = [
-    ("Cybersecurity in IT Environments", "Specialization Course · Ongoing"),
+    ("Cybersecurity in IT Environments", "Specialization Course"),
     ("Multiplatform Application Development (DAM)", "Higher Vocational Education"),
     ("Microcomputer Systems and Networks (SMR)", "Intermediate Vocational Education"),
 ]
@@ -247,8 +278,13 @@ y += 24
 
 # ---------- 05 connect ----------
 y = section(y + 56, "05", "Connect") + 34
-for label, x in (("Email ↗", L), ("LinkedIn ↗", L + 100), ("GitHub ↗", L + 220)):
-    text(x, y, label, 14, TXT, "bold")
+email = "contacto0087@gmail.com"
+add(f'<a href="mailto:{e(email)}">')
+text(L, y, email, 14, TXT, "bold")
+add('</a>')
+add(f'<a href="https://github.com/{e(LOGIN)}">')
+text(L + 220, y, "GitHub ↗", 14, TXT, "bold")
+add('</a>')
 
 H = y + 48
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
