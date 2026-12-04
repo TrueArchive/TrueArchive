@@ -4,13 +4,19 @@
 
 </div>
 
-<sub>`@TrueArchive` · en GitHub desde [AÑO]</sub>
+<div align="center">
+
+<img src="https://github.com/TrueArchive.png?size=240" width="140" alt="TrueArchive" />
 
 # [TU NOMBRE / ALIAS]
 
+`@TrueArchive` · en GitHub desde [AÑO]
+
 **Desarrollo multiplataforma · Administración de sistemas · Ciberseguridad**
 
-Construyo software seguro, administro los sistemas donde se ejecuta y aplico ciberseguridad desde la primera línea de código hasta el último registro de log. Me gustan las arquitecturas limpias, la infraestructura reproducible y el trabajo trazable.
+<sub>Construyo software seguro, administro los sistemas donde se ejecuta y aplico ciberseguridad<br>desde la primera línea de código hasta el último registro de log.</sub>
+
+</div>
 
 ---
 
@@ -26,61 +32,79 @@ Construyo software seguro, administro los sistemas donde se ejecuta y aplico cib
 
 ## #1 Repositorios
 
-> Proyectos extraídos de mis propios repositorios → [github.com/TrueArchive?tab=repositories](https://github.com/TrueArchive?tab=repositories)
+> Proyectos extraídos de mis propios repositorios → [ver todos](https://github.com/TrueArchive?tab=repositories)
 
 | Repositorio | Qué resuelve | Stack |
 |:--|:--|:--|
-| [**[Repo 1]**](https://github.com/TrueArchive/[repo-1]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` `[Tecnología]` |
-| [**[Repo 2]**](https://github.com/TrueArchive/[repo-2]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` `[Tecnología]` |
-| [**[Repo 3]**](https://github.com/TrueArchive/[repo-3]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` `[Tecnología]` |
+| [**[Repo 1]**](https://github.com/TrueArchive/[repo-1]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` |
+| [**[Repo 2]**](https://github.com/TrueArchive/[repo-2]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` |
+| [**[Repo 3]**](https://github.com/TrueArchive/[repo-3]) | [Breve explicación de qué hace / qué problema resuelve] | `[Tecnología]` `[Tecnología]` |
 
 ### Actividad y commits
 
-Trabajo con commits pequeños y atómicos, con mensajes descriptivos (`tipo: ámbito – cambio`), de modo que cada cambio sea trazable y fácil de revisar o revertir. Las ramas son de corta vida y los cambios relevantes para la seguridad se documentan siempre.
+Commits pequeños y atómicos con mensajes descriptivos (`tipo: ámbito – cambio`), para que cada cambio sea trazable y fácil de revisar o revertir. Ramas de corta vida y cambios de seguridad siempre documentados.
 
 - **Estilo de commits:** [Conventional Commits / convención propia]
-- **Actividad reciente:** consulta mi [gráfico de contribuciones](https://github.com/TrueArchive)
+- **Actividad reciente:** [gráfico de contribuciones](https://github.com/TrueArchive)
 
 ---
 
 ## Conocimientos técnicos
 
-### Lenguajes y programación
+**Lenguajes y programación**
 
-| | | |
-|:--|:--|:--|
-| Java | JavaScript | Kotlin |
-| SQL | Python *(nivel básico)* | C# *(nivel básico)* |
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,kotlin,py,cs&theme=dark">
+    <img src="https://skillicons.dev/icons?i=java,js,kotlin,py,cs&theme=light" alt="Java, JavaScript, Kotlin, Python, C#" />
+  </picture>
+</p>
 
-### Desarrollo / Frameworks
+`Java` · `JavaScript` · `Kotlin` · `SQL` · `Python` *(básico)* · `C#` *(básico)*
 
-| | | |
-|:--|:--|:--|
-| React | Node.js | Angular |
-| Ionic | Android | Tailwind CSS |
+**Desarrollo / Frameworks**
 
-### Bases de datos
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,angular,ionic,androidstudio,tailwind&theme=dark">
+    <img src="https://skillicons.dev/icons?i=react,nodejs,angular,ionic,androidstudio,tailwind&theme=light" alt="React, Node.js, Angular, Ionic, Android, Tailwind CSS" />
+  </picture>
+</p>
 
-| | | |
-|:--|:--|:--|
-| MySQL | MariaDB | PostgreSQL |
-| MongoDB | SQL Server | |
+`React` · `Node.js` · `Angular` · `Ionic` · `Android` · `Tailwind CSS`
 
-### Sistemas e infraestructura
+**Bases de datos**
 
-| | | |
-|:--|:--|:--|
-| Linux | Windows Server | Active Directory |
-| Redes · TCP/IP · VLANs · Firewall | Virtualización (VMware / VirtualBox / Proxmox) | Docker |
-| Git | GitHub Actions | |
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,postgres,mongodb&theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql,mariadb,postgres,mongodb&theme=light" alt="MySQL, MariaDB, PostgreSQL, MongoDB" />
+  </picture>
+</p>
 
-### Ciberseguridad
+`MySQL` · `MariaDB` · `PostgreSQL` · `MongoDB` · `SQL Server`
 
-| | | |
-|:--|:--|:--|
-| Análisis de vulnerabilidades | Hardening de sistemas | Seguridad en redes |
-| OWASP Top 10 / seguridad web | Criptografía básica | Gestión de logs / SIEM |
-| Respuesta básica a incidentes | | |
+**Sistemas e infraestructura**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,bash,docker,git,githubactions&theme=dark">
+    <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,githubactions&theme=light" alt="Linux, Bash, Docker, Git, GitHub Actions" />
+  </picture>
+</p>
+
+`Linux` · `Windows Server` · `Active Directory` · `Redes / TCP-IP / VLANs / Firewall` · `Virtualización (VMware / VirtualBox / Proxmox)` · `Docker` · `Git` · `GitHub Actions`
+
+**Ciberseguridad**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kali,wireshark&theme=dark">
+    <img src="https://skillicons.dev/icons?i=kali,wireshark&theme=light" alt="Kali, Wireshark" />
+  </picture>
+</p>
+
+`Análisis de vulnerabilidades` · `Hardening de sistemas` · `Seguridad en redes` · `OWASP Top 10 / seguridad web` · `Criptografía básica` · `Gestión de logs / SIEM` · `Respuesta básica a incidentes`
 
 ---
 
@@ -93,3 +117,11 @@ Trabajo con commits pequeños y atómicos, con mensajes descriptivos (`tipo: ám
 | **Grado Medio en Sistemas Microinformáticos y Redes (SMR)** | Sistemas y redes |
 
 ---
+
+## Contacto
+
+<div align="center">
+
+[**Email**](mailto:[TU-EMAIL]) · [**LinkedIn**](https://www.linkedin.com/in/[TU-USUARIO]) · [**GitHub**](https://github.com/TrueArchive)
+
+</div>
