@@ -1,0 +1,95 @@
+name: Update README metrics
+
+on:
+  schedule:
+    - cron: "0 6 * * *"      # every day at 06:00 UTC
+  workflow_dispatch:          # manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update metrics block in both READMEs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: TrueArchive
+        run: |
+          python3 - <<'PY'
+          import os, re, json, urllib.request
+
+          user = os.environ["USERNAME"]
+          token = os.environ["GH_TOKEN"]
+
+          def api(url, data=None):
+              req = urllib.request.Request(
+                  url,
+                  data=data,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "User-Agent": "readme-metrics",
+                  },
+              )
+              with urllib.request.urlopen(req) as r:
+                  return json.load(r)
+
+          # Public, non-fork repositories
+          repos, page = [], 1
+          while True:
+              batch = api(f"https://api.github.com/users/{user}/repos?per_page=100&type=owner&page={page}")
+              if not batch:
+                  break
+              repos += batch
+              page += 1
+          repos = [r for r in repos if not r["fork"]]
+          n_repos = len(repos)
+          n_langs = len({r["language"] for r in repos if r["language"]})
+
+          # Commit contributions in the last year (GraphQL)
+          query = {
+              "query": "query($login:String!){user(login:$login){contributionsCollection{totalCommitContributions}}}",
+              "variables": {"login": user},
+          }
+          res = api("https://api.github.com/graphql", json.dumps(query).encode())
+          n_commits = res["data"]["user"]["contributionsCollection"]["totalCommitContributions"]
+
+          blocks = {
+              "README.md": (
+                  "| Repositorios | Commits (último año) | Lenguajes | Enfoque |\n"
+                  "|:---:|:---:|:---:|:---:|\n"
+                  f"| **{n_repos}** repos | **{n_commits}** commits | **{n_langs}** | Dev · SysAdmin · Sec |"
+              ),
+              "README.en.md": (
+                  "| Repositories | Commits (last year) | Languages | Focus |\n"
+                  "|:---:|:---:|:---:|:---:|\n"
+                  f"| **{n_repos}** repos | **{n_commits}** commits | **{n_langs}** | Dev · SysAdmin · Sec |"
+              ),
+          }
+
+          pattern = re.compile(r"(<!-- METRICS:START -->\n).*?(\n<!-- METRICS:END -->)", re.S)
+
+          for path, table in blocks.items():
+              with open(path, encoding="utf-8") as f:
+                  content = f.read()
+              new = pattern.sub(lambda m: m.group(1) + table + m.group(2), content)
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(new)
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.en.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "chore: update profile metrics"
+            git push
+          fi
