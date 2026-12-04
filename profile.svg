@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1598" viewBox="0 0 840 1598" role="img" aria-label="TrueArchive GitHub profile" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1598" viewBox="0 0 840 1598" role="img" aria-label="TrueArchive GitHub profile">
 <rect width="840" height="1598" fill="#0d1117"/>
 <text x="40" y="40" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">@TrueArchive · on GitHub since 2026</text>
-<text x="40" y="90" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" fill="#f0f6fc" text-anchor="start">[TU NOMBRE]</text>
+<text x="40" y="90" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" fill="#f0f6fc" text-anchor="start">TrueArchive</text>
 <text x="40" y="120" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#c9d1d9" text-anchor="start">Multiplatform Developer · SysAdmin · Cybersecurity Student</text>
 <text x="40" y="144" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Building secure software, managing IT infrastructure, and hardening systems.</text>
 <line x1="40" y1="172" x2="800" y2="172" stroke="#21262d"/>
@@ -13,7 +13,7 @@
 <text x="440.0" y="216" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#f0f6fc" text-anchor="start">0</text>
 <text x="440.0" y="238" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">followers</text>
 <line x1="420.0" y1="190" x2="420.0" y2="244" stroke="#21262d"/>
-<text x="630.0" y="216" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#f0f6fc" text-anchor="start">10</text>
+<text x="630.0" y="216" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#f0f6fc" text-anchor="start">20</text>
 <text x="630.0" y="238" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">contributions last year</text>
 <line x1="610.0" y1="190" x2="610.0" y2="244" stroke="#21262d"/>
 <line x1="40" y1="264" x2="800" y2="264" stroke="#21262d"/>
@@ -136,66 +136,67 @@
 <text x="72" y="1239" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#f0f6fc" text-anchor="start">The year in contributions</text>
 <line x1="40" y1="1252" x2="800" y2="1252" stroke="#21262d" stroke-width="1"/>
 <rect x="40.5" y="1272.5" width="759" height="149" rx="8" fill="#161b22" stroke="#30363d"/>
-<rect x="59.0" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="73.0" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="86.9" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="100.9" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="114.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="128.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="142.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="156.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="170.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="184.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="198.6" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="212.6" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="226.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="240.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="254.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="268.4" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="282.4" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="296.3" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="310.3" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="324.3" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="338.2" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="352.2" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="366.2" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="380.1" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="394.1" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="408.0" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="422.0" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="436.0" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="449.9" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="463.9" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="477.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="491.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="505.8" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="519.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="533.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="547.7" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="561.6" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="575.6" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="589.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="603.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="617.5" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="631.4" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="645.4" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="659.3" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="673.3" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="687.3" y="1358.0" width="10.0" height="26.0" rx="2" fill="#2ea043"/>
-<rect x="701.2" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="715.2" y="1338.0" width="10.0" height="46.0" rx="2" fill="#3fb950"/>
-<rect x="729.2" y="1358.0" width="10.0" height="26.0" rx="2" fill="#2ea043"/>
-<rect x="743.1" y="1318.0" width="10.0" height="66.0" rx="2" fill="#3fb950"/>
-<rect x="757.1" y="1381.0" width="10.0" height="3.0" rx="2" fill="#21262d"/>
-<rect x="771.0" y="1318.0" width="10.0" height="66.0" rx="2" fill="#3fb950"/>
+<rect x="59.0" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="72.7" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="86.4" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="100.1" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="113.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="127.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="141.2" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="154.9" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="168.6" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="182.3" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="196.0" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="209.7" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="223.4" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="237.1" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="250.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="264.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="278.2" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="291.9" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="305.6" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="319.3" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="333.0" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="346.7" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="360.4" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="374.1" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="387.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="401.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="415.2" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="428.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="442.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="456.2" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="469.9" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="483.6" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="497.3" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="511.0" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="524.7" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="538.4" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="552.1" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="565.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="579.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="593.2" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="606.9" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="620.6" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="634.3" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="648.0" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="661.7" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="675.4" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="689.1" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="702.8" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="716.5" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="730.2" y="1372.5" width="9.7" height="11.5" rx="2" fill="#2ea043"/>
+<rect x="743.9" y="1381.0" width="9.7" height="3.0" rx="2" fill="#21262d"/>
+<rect x="757.6" y="1334.4" width="9.7" height="49.6" rx="2" fill="#3fb950"/>
+<rect x="771.3" y="1318.0" width="9.7" height="66.0" rx="2" fill="#3fb950"/>
 <text x="59" y="1406" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#484f58" text-anchor="start">12 months ago</text>
 <text x="781" y="1406" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#484f58" text-anchor="end">now</text>
 <text x="59" y="1302" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Contribution activity</text>
-<text x="40" y="1446" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">10 contributions in the last 12 months · Current streak: 0 days</text>
+<text x="40" y="1446" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">20 contributions in the last 12 months · Current streak: 2 days</text>
 <text x="40" y="1502" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#484f58" text-anchor="start">05</text>
 <text x="72" y="1503" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#f0f6fc" text-anchor="start">Connect</text>
 <line x1="40" y1="1516" x2="800" y2="1516" stroke="#21262d" stroke-width="1"/>
 <text x="40" y="1550" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#f0f6fc" text-anchor="start">Email ↗</text>
 <text x="140" y="1550" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#f0f6fc" text-anchor="start">LinkedIn ↗</text>
 <text x="260" y="1550" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#f0f6fc" text-anchor="start">GitHub ↗</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MjU3MDc3Ny01OWVlLTQ5YjAtYTQyOC1iZDRiYTAxMzg1MTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM69Jppt6hehfwLVdEXv8n8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NTYxNjkxMy1jYjE4LTQ4MGEtOTViMy00Y2I1OTViOWE2NjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5gDJ1LSYYr/gbdn78vtqGwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggJQ1WOpK11sQaLYUSmpAKjZ9ZuZ6iia2Q11btgJZVpj+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB+oqlXReEUzTW5fmlhTmOYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMTUXQ6qaZoksx1orLYHUU2Tbmh2XZim4DF18GPmA42+ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GW4OZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQyNTcwNzc3LTU5ZWUtNDliMC1hNDI4LWJkNGJhMDEzODUxOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ0MDJlZGMxLWZkMGUtNGVkNi1hNWFlLWE0MTU3ZDdjYjAzZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAlDVY6krXWxBothRKakAqNn1m5nqKJrZDXVu2AllWmP6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNZbefKBSBC+XUkCaoYbIm/d1Zal7wkqGLfSk6c5a8zyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggc0LyijvUrgEtyyqrRyUQnaggIhn7QTIw7cB/xb2PPBJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGiisDLpkjIpuHvhlpNZ5crrD46JLATkqmtKW33bENWOqCvyoo1F/3Ews3rjk8RXc82BVEBCib+pQT+toxlsuwE=</c2pa:manifest></metadata></svg>
+</svg>
