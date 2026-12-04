@@ -1,15 +1,20 @@
-name: Update profile.svg
+name: Update profile
 
 on:
   schedule:
-    - cron: "0 6 * * *"        # daily, 06:00 UTC
-  workflow_dispatch:            # manual run from the Actions tab
+    - cron: "0 6 * * *"        # diario, 06:00 UTC
+  workflow_dispatch:            # ejecución manual desde la pestaña Actions
   push:
     paths:
       - "scripts/generate_profile.py"
+      - ".github/workflows/update-readme.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -21,23 +26,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate profile.svg with real GitHub data
+      - name: Generate README.md and assets/*.svg with real GitHub data
         env:
-          # Optional PAT (scope: read:user) to also count private contributions.
-          # Falls back to the default token (public data only).
+          # PAT opcional (scope: read:user) para contar también contribuciones privadas.
+          # Si no existe, usa el token por defecto (solo datos públicos).
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           PROFILE_USER: TrueArchive
-          # PROFILE_NAME: "Your Name"   # uncomment to force the displayed name
+          # PROFILE_NAME: "Tu nombre"   # descomenta para forzar el nombre mostrado
         run: python scripts/generate_profile.py
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile.svg
+          git add -A README.md assets
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "chore: update profile.svg"
+            git commit -m "chore: update profile"
             git push
           fi
