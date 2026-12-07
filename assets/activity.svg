@@ -380,6 +380,7 @@
 <rect x="789.8" y="164" width="12.1" height="12" rx="2.5" fill="#21262d"/>
 <rect x="804.9" y="74" width="12.1" height="12" rx="2.5" fill="#21262d"/>
 <text x="804.906" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#484f58" text-anchor="start">Dec</text>
+<rect x="804.9" y="89" width="12.1" height="12" rx="2.5" fill="#21262d"/>
 <text x="675" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#484f58" text-anchor="end">Less</text>
 <rect x="681" y="25" width="12" height="12" rx="2.5" fill="#21262d"/>
 <rect x="696" y="25" width="12" height="12" rx="2.5" fill="#0e4429"/>
